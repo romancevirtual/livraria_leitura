@@ -1,0 +1,110 @@
+/* CUERPO */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #fdfdfd;
+  color: #333;
+}
+
+/* TÍTULOS */
+h2 {
+  font-weight: 600;
+  color: #003366;
+  border-bottom: 2px solid #003366;
+  padding-bottom: 8px;
+  margin-bottom: 10px;
+}
+
+/* DESCRIÇÕES */
+.lead {
+  color: #212529; 
+  font-size: 1.25rem;
+  line-height: 1.8;
+}
+
+/* BOTÕES */
+.btn {
+  min-width: 120px;
+  background-color: #005aa7;
+  border: none;
+}
+
+.btn-primary {
+    background-color: #7a8085;
+}
+
+.btn-primary:hover {
+  background-color: #e94141;
+}
+
+.btn-secondary:hover {
+  background-color: #002244;
+}
+
+/* FORMULÁRIO */
+.form-control,
+.custom-select,
+textarea {
+  font-size: 1rem;
+}
+
+/* CARROSSEL */
+#carouselExampleIndicators {
+  border-radius: 6px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  max-height: 350px;
+  overflow: hidden;
+}
+
+.carousel-inner img {
+  object-fit: cover;
+  height: 100%;
+}
+
+/* CARDS */
+.card-deck {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.5rem;
+}
+
+.card {
+  min-width: 250px;
+  max-width: 300px;
+  border: none;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transition: transform 0.2s ease;
+}
+
+.card:hover {
+  transform: scale(1.03);
+}
+
+.card-img-top {
+  height: 350px;
+  object-fit: cover;
+}
+
+/* IFRAME ETC */
+iframe {
+  border-radius: 4px;
+}
+
+@media (max-width: 768px) {
+  .lead {
+    font-size: 1rem;
+    padding: 0 10px;
+    margin-top: 10px;
+  }
+}
+
+@media (max-width: 767px) {
+  .col-6 {
+    flex: 0 0 100%;
+    max-width: 100%;
+  }
+
+  iframe {
+    height: 300px;
+  }
+}
